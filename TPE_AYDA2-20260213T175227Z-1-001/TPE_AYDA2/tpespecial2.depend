@@ -1,0 +1,210 @@
+# depslib dependency file v1.0
+1697814707 source:c:\users\abril\documents\uni\materias\tpespecial2\main.cpp
+	<iostream>
+	<fstream>
+	"Grafo.h"
+	"Rutas.h"
+	"Aeropuerto.h"
+	"Servicios.h"
+
+1697735450 source:c:\users\abril\documents\uni\materias\tpespecial2\src\grafo.cpp
+	"Grafo.h"
+	"Rutas.h"
+
+1697730390 c:\users\abril\documents\uni\materias\tpespecial2\include\grafo.h
+	<list>
+	<map>
+	<iterator>
+	<cassert>
+
+1697745295 source:c:\users\abril\documents\uni\materias\tpespecial2\src\aeropuerto.cpp
+	"Aeropuerto.h"
+
+1697745295 c:\users\abril\documents\uni\materias\tpespecial2\include\aeropuerto.h
+	"string"
+
+1697736707 source:c:\users\abril\documents\uni\materias\tpespecial2\src\reservas.cpp
+	"Reservas.h"
+
+1697736748 c:\users\abril\documents\uni\materias\tpespecial2\include\reservas.h
+	"string"
+
+1697744690 source:c:\users\abril\documents\uni\materias\tpespecial2\src\rutas.cpp
+	"Rutas.h"
+
+1697744678 c:\users\abril\documents\uni\materias\tpespecial2\include\rutas.h
+	"string"
+	<map>
+
+1697814345 c:\users\abril\documents\uni\materias\tpespecial2\servicios.h
+	<iostream>
+	<fstream>
+	"Grafo.h"
+	"Rutas.h"
+	"Aeropuerto.h"
+
+1698847630 source:c:\users\lopez\desktop\facultad\segundo\segundo cuatri\ayda ii\tpespecial2 - ayda\main.cpp
+	<iostream>
+	<fstream>
+	"Grafo.h"
+	"Rutas.h"
+	"Aeropuerto.h"
+	"Servicios.h"
+	"Reservas.h"
+
+1698693382 c:\users\lopez\desktop\facultad\segundo\segundo cuatri\ayda ii\tpespecial2 - ayda\include\grafo.h
+	<list>
+	<map>
+	<iterator>
+	<cassert>
+
+1698516724 c:\users\lopez\desktop\facultad\segundo\segundo cuatri\ayda ii\tpespecial2 - ayda\include\rutas.h
+	"string"
+	<map>
+
+1698516724 c:\users\lopez\desktop\facultad\segundo\segundo cuatri\ayda ii\tpespecial2 - ayda\include\aeropuerto.h
+	"string"
+
+1698848979 c:\users\lopez\desktop\facultad\segundo\segundo cuatri\ayda ii\tpespecial2 - ayda\servicios.h
+	<iostream>
+	<fstream>
+	"Grafo.h"
+	"Rutas.h"
+	"Aeropuerto.h"
+	"Reservas.h"
+	<set>
+
+1698848197 source:c:\users\lopez\desktop\facultad\segundo\segundo cuatri\ayda ii\tpespecial2 - ayda\servicios.cpp
+	"Servicios.h"
+	<iostream>
+	<fstream>
+	<cfloat>
+
+1698516724 source:c:\users\lopez\desktop\facultad\segundo\segundo cuatri\ayda ii\tpespecial2 - ayda\src\aeropuerto.cpp
+	"Aeropuerto.h"
+
+1698693811 source:c:\users\lopez\desktop\facultad\segundo\segundo cuatri\ayda ii\tpespecial2 - ayda\src\grafo.cpp
+	"Grafo.h"
+	"Rutas.h"
+	<iostream>
+	<fstream>
+
+1698516724 source:c:\users\lopez\desktop\facultad\segundo\segundo cuatri\ayda ii\tpespecial2 - ayda\src\reservas.cpp
+	"Reservas.h"
+
+1698516724 c:\users\lopez\desktop\facultad\segundo\segundo cuatri\ayda ii\tpespecial2 - ayda\include\reservas.h
+	"string"
+
+1698516724 source:c:\users\lopez\desktop\facultad\segundo\segundo cuatri\ayda ii\tpespecial2 - ayda\src\rutas.cpp
+	"Rutas.h"
+
+1698541144 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\tpespecial2 - ayda\servicios.cpp
+	"Servicios.h"
+	<iostream>
+	<fstream>
+
+1698534680 c:\users\abril\documents\uni\materias\tpespecial2 - ayda\tpespecial2 - ayda\servicios.h
+	<iostream>
+	<fstream>
+	"Grafo.h"
+	"Rutas.h"
+	"Aeropuerto.h"
+	"Reservas.h"
+
+1698516722 c:\users\abril\documents\uni\materias\tpespecial2 - ayda\tpespecial2 - ayda\include\grafo.h
+	<list>
+	<map>
+	<iterator>
+	<cassert>
+
+1698516722 c:\users\abril\documents\uni\materias\tpespecial2 - ayda\tpespecial2 - ayda\include\rutas.h
+	"string"
+	<map>
+
+1698516722 c:\users\abril\documents\uni\materias\tpespecial2 - ayda\tpespecial2 - ayda\include\aeropuerto.h
+	"string"
+
+1698516722 c:\users\abril\documents\uni\materias\tpespecial2 - ayda\tpespecial2 - ayda\include\reservas.h
+	"string"
+
+1698516722 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\tpespecial2 - ayda\src\aeropuerto.cpp
+	"Aeropuerto.h"
+
+1698540643 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\tpespecial2 - ayda\src\grafo.cpp
+	"Grafo.h"
+	"Rutas.h"
+	<iostream>
+	<fstream>
+
+1698516722 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\tpespecial2 - ayda\src\reservas.cpp
+	"Reservas.h"
+
+1698516722 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\tpespecial2 - ayda\src\rutas.cpp
+	"Rutas.h"
+
+1698539722 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\tpespecial2 - ayda\main.cpp
+	<iostream>
+	<fstream>
+	"Grafo.h"
+	"Rutas.h"
+	"Aeropuerto.h"
+	"Servicios.h"
+	"Reservas.h"
+
+1701373531 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\main.cpp
+	<iostream>
+	<fstream>
+	"Grafo.h"
+	"Rutas.h"
+	"Aeropuerto.h"
+	"Servicios.h"
+	"Reservas.h"
+
+1700947979 c:\users\abril\documents\uni\materias\tpespecial2 - ayda\include\grafo.h
+	<list>
+	<map>
+	<iterator>
+	<cassert>
+
+1698855703 c:\users\abril\documents\uni\materias\tpespecial2 - ayda\include\rutas.h
+	"string"
+	<map>
+
+1698855703 c:\users\abril\documents\uni\materias\tpespecial2 - ayda\include\aeropuerto.h
+	"string"
+
+1701311046 c:\users\abril\documents\uni\materias\tpespecial2 - ayda\servicios.h
+	<iostream>
+	<fstream>
+	"Grafo.h"
+	"Rutas.h"
+	"Aeropuerto.h"
+	"Reservas.h"
+	<set>
+	<vector>
+
+1698855703 c:\users\abril\documents\uni\materias\tpespecial2 - ayda\include\reservas.h
+	"string"
+
+1698855703 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\src\aeropuerto.cpp
+	"Aeropuerto.h"
+
+1698891967 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\src\grafo.cpp
+	"Grafo.h"
+	"Rutas.h"
+	<iostream>
+	<fstream>
+
+1698855703 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\src\reservas.cpp
+	"Reservas.h"
+
+1698855703 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\src\rutas.cpp
+	"Rutas.h"
+
+1701373010 source:c:\users\abril\documents\uni\materias\tpespecial2 - ayda\servicios.cpp
+	"Servicios.h"
+	<iostream>
+	<fstream>
+	<cfloat>
+	<iomanip>
+

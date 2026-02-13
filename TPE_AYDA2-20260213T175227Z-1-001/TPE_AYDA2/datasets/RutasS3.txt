@@ -1,0 +1,7 @@
+Humberto Delgado,Kingsford Smith,18197,0,{United Airlines-200,}
+Kingsford Smith,Armando Tola,9735.24,0,{LATAM-186,Delta-96,}
+Ministro Pistarini,Armando Tola,2054.86,1,{Aerolineas-120,}
+Ministro Pistarini,Pucon,1291.71,0,{United Airlines-120,}
+Pucon,Humberto Delgado,10787.62,0,{LATAM-120,Delta-80,}
+Pucon,Armando Tola,20134,0,{LATAM-186,Delta-96,}
+Kingsford Smith,Ministro Pistarini,5341,0,{LATAM-186,Delta-96,}
